@@ -1,0 +1,149 @@
+.interests__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.interests__card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.interests__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border-strong);
+  margin-bottom: 4px;
+}
+
+.interests__title {
+  font-size: 17px;
+  color: var(--text);
+}
+
+.interests__desc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.interests__github {
+  margin-top: 56px;
+}
+
+.interests__github-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.interests__sub {
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.interests__github-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-strong);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.interests__github-lead {
+  margin: 0 0 22px;
+  color: var(--text-muted);
+  max-width: 640px;
+}
+
+.interests__repos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.interests__repo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.interests__repo:hover {
+  color: var(--text);
+}
+
+.interests__repo-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.interests__repo-mark {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.interests__repo-name {
+  font-size: 16px;
+  margin: 0;
+  flex: 1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.interests__repo-arrow {
+  font-size: 14px;
+  color: var(--text-muted);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.interests__repo:hover .interests__repo-arrow {
+  transform: translate(2px, -2px);
+  color: var(--accent-strong);
+}
+
+.interests__repo-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.interests__repo-tags {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .interests__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .interests__repos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .interests__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .interests__repos {
+    grid-template-columns: 1fr;
+  }
+}
