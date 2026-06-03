@@ -1,0 +1,87 @@
+.education__grid {
+  display: grid;
+  gap: 20px;
+}
+
+.education__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.education__icon {
+  font-size: 32px;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.education__degree {
+  font-size: 18px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.education__inst {
+  margin: 0 0 8px;
+}
+
+.education__period {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--accent-strong);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 600;
+}
+
+.education__cgpa {
+  margin-top: 14px;
+  max-width: 260px;
+}
+
+.education__cgpa-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.education__cgpa-label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.education__cgpa-value {
+  font-size: 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.education__cgpa-max {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.education__cgpa-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.education__cgpa-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+  transition: width 0.6s ease;
+}

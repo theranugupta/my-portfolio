@@ -1,0 +1,110 @@
+.ach__metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.ach__metric {
+  text-align: center;
+  padding: 20px 16px;
+}
+
+.ach__metric-value {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.ach__metric-label {
+  color: var(--text-muted);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.ach__split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+}
+
+.ach__sub {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.ach__awards {
+  display: grid;
+  gap: 14px;
+}
+
+.ach__award {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.ach__award-icon {
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.ach__award-title {
+  font-size: 16px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.ach__award-desc {
+  margin: 0;
+  font-size: 14px;
+}
+
+.ach__comp {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.ach__comp-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 4px;
+  color: var(--text);
+}
+
+.ach__comp-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(22, 163, 74, 0.12);
+  color: var(--success);
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .ach__metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ach__split {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,38 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0;
+  margin-top: 60px;
+  background: var(--bg-elevated);
+}
+
+.footer__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer__brand {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.footer__small {
+  margin: 4px 0 0;
+  font-size: 13px;
+}
+
+.footer__links {
+  display: flex;
+  gap: 18px;
+}
+
+.footer__links a {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.footer__links a:hover {
+  color: var(--accent-strong);
+}
